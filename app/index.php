@@ -4,7 +4,7 @@ require_once 'inc/page.inc.php';
 
 const Allumettes = 21;
 
-function afficherAllumettes($nombre) : string {
+function afficherAllumettes(int $nombres) : string {
     $affichage = " ";
     for($i = 1; $i <=Allumettes; $i++) {
         $affichage .= " --$1--";
@@ -23,7 +23,6 @@ echo $page->render();
 
 
 $html = <<<HTML
-
 <h1>"le jeu des allumettes"</h1>
-
+$affichage;
 HTML;
