@@ -6,14 +6,24 @@ const Allumettes = 21;
 
 function afficherAllumettes($nombre) : string {
     $affichage = " ";
-    ()
+    for($i = 1; $i <=Allumettes; $i++) {
+        $affichage .= " --$1--";
+    }
+    return $affichage;
 }
 
 
 
 $page = (new HTMLPage('Le jeu des allumettes'))
     ->setupBootstrap()
-    ->setContent(afficherAllumettes(Allumettes))
-    ->setupNavigationTransition();
-
+    ->setContent(afficherAllumettes($affichage))
+    ->setupNavigationTransition()
+    ->render();
 echo $page->render();
+
+
+$html = <<<HTML
+
+<h1>"le jeu des allumettes"</h1>
+
+HTML;
